@@ -4,12 +4,12 @@
     <name>snipsco-jetbrains</name>
     <vendor>wanoo21</vendor>
 
-    <depends>com.intellij.modules.platform</depends>
+    <dependencies>
+        <plugin id="com.intellij.modules.platform"/>
+    </dependencies>
 
     <resource-bundle>messages.MyBundle</resource-bundle>
 
     <extensions defaultExtensionNs="com.intellij">
-        <toolWindow factoryClass="com.github.wanoo21.snipscojetbrains.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
-        <postStartupActivity implementation="com.github.wanoo21.snipscojetbrains.startup.MyProjectActivity" />
     </extensions>
 </idea-plugin>
