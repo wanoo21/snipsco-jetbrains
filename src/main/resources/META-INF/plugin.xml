@@ -11,5 +11,19 @@
     <resource-bundle>messages.MyBundle</resource-bundle>
 
     <extensions defaultExtensionNs="com.intellij">
+        <notificationGroup id="SnipsCo" displayType="BALLOON" isLogByDefault="true"/>
+        <applicationConfigurable
+                parentId="tools"
+                id="com.github.wanoo21.snipscojetbrains.settings"
+                key="settings.display.name"
+                bundle="messages.MyBundle"
+                instance="com.github.wanoo21.snipscojetbrains.SnipsCoSettingsConfigurable"/>
     </extensions>
+
+    <actions>
+        <action id="SnipsCo" class="com.github.wanoo21.snipscojetbrains.SnipsCoAction">
+            <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+            <keyboard-shortcut keymap="$default" first-keystroke="control alt S"/>
+        </action>
+    </actions>
 </idea-plugin>
